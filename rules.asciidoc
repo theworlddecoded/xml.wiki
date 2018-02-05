@@ -1,0 +1,50 @@
+* X - can be extended by the user who builds it
+* M - using tags to define the data structure 
+```xml 
+<tag>here info</tag> 
+```
+* CASE SENSITIVE <Tag> is not the same thing with <tag>
+* tags can be nested (child>parent) but cannot overlap: 
+```xml 
+<el1>text here<el2>content</el1></el2>
+```
+* we must have a root element
+
+-  this is not valid
+```xml
+<element1>here something</element1>
+<element2>info</element2>
+```
+
+- this is valid
+```xml
+<root_element>
+<element1>here something</element1>
+<element2>info</element2>
+</root_element>
+```
+
+* the header must be the first line from our file
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+```
+* we can have attributes with different names:
+```xml
+<element atr1="the_value" atr2="another_value">
+content
+</element>
+```
+* you must escape the characters & < > " ' using entities like &amp; &lt; &gt; &quot; &aps;
+* comments are inside <!-- comment text here -->
+- comment cannot be inside a tag
+
+* tags without content can be written like this:
+
+```xml
+<empty_element></empty_element>
+```
+
+### or
+```xml
+<empty_element/> 
+```
