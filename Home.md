@@ -4,6 +4,6 @@
 ***
 
 #### 03-11-2017
-[basic rules](https://github.com/theworlddecoded/xml/wiki/rules)
+[basic rules](https://github.com/theworlddecoded/xml/wiki/basic-rules)
 
 ***
