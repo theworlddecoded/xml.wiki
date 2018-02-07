@@ -1,1 +1,9 @@
-Welcome to the xml wiki!
+#### 03-11-2017
+[advantages](https://github.com/theworlddecoded/xml/wiki/advantages)
+
+***
+
+#### 03-11-2017
+[rules](https://github.com/theworlddecoded/xml/wiki/rules)
+
+***
