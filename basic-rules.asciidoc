@@ -48,3 +48,33 @@ content
 ```xml
 <empty_element/> 
 ```
+
+### Namespaces and CSS
+
+
+```css
+a_file.css
+
+table { border: 1px solid red; }
+td { border: 1px solid blue; }
+cell1 { padding: 5px; border: 10px dotted yellow; }
+```
+
+```xml
+a_file.xml
+
+<?xml-stylesheet type="text/css" href="a_file.css"?>
+<root xmlns:a="a_uri_here" xmlns:b="a_uri_here">
+<a:table>
+  <a:tr>
+    <a:td>Apple</a:td>
+    <a:td>Banana</a:td>
+    <a:td>Cocos</a:td>
+  </a:tr>
+</a:table>
+<b:table>
+<b:cell1>asd</b:cell1>
+<b:cell2>gfg</b:cell2>
+</b:table>
+</root>
+```
