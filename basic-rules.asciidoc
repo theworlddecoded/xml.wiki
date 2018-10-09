@@ -1,5 +1,6 @@
 * X - can be extended by the user who builds it
 * M - using tags to define the data structure 
+* L - language
 ```xml 
 <tag>here info</tag> 
 ```
